@@ -98,3 +98,7 @@ git clone https://github.com/PttCodingMan/ptt-ai-moderator.git && cd ptt-ai-mode
 ## 免責
 
 本工具僅供板主輔助巡板與板規稽核之用。違規判定為 AI 依規則之初步建議，**非最終裁決**，一切處置由板主自行判斷負責。巡邏輸出（`records/`）含實名 PTT 帳號、違規判定與文章內容，已列入 `.gitignore`、**只留在本機不進版控**；若你要自行備份或分享，請留意當事人權益。
+
+## 授權
+
+[MIT](LICENSE)
